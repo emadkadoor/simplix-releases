@@ -1,11 +1,11 @@
 {
-  "version": "2026.1.43",
+  "version": "2026.1.44",
   "mandatory": false,
-  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.43/SimplixERP-Setup-2026.1.43.exe",
-  "sha256": "090b1b2bedc89a326a1c6f6e2a1e6af74ff2c1b2ce22e5fe28906706396bc07f",
+  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.44/SimplixERP-Setup-2026.1.44.exe",
+  "sha256": "eb4cfbe0e59c61aa77ac154ad1eb1b42f558a56825f54aad27983b2141bb895a",
   "notes": {
-    "ar": "• زر «📕 PDF» يُخرج الملف فوراً باسمه وحالته كما في أودو (مسودة فاتورة - العميل / فاتورة رقم - العميل) ويحفظه في التنزيلات › Simplix\n• بحث ذكي في كل مكان: أي جزء من الاسم، الكلمات بأي ترتيب، والكتابة بأي شكل (أ/ا، ة/ه، ى/ي، الأرقام العربية)\n• القيود والفواتير والسندات والأوامر تُوجد أيضاً بكلمة من اسم الجهة",
-    "en": "• «📕 PDF» makes the file at once, named by number and state as in Odoo, saved in Downloads › Simplix\n• Smart search everywhere: any part of the name, words in any order, Arabic spelled any common way\n• Entries, invoices, vouchers and orders are also found by a word of their party's name",
-    "tr": "• «📕 PDF» dosyayı hemen, Odoo'daki gibi numara ve duruma göre adlandırıp İndirilenler › Simplix'e kaydeder\n• Her yerde akıllı arama: adın herhangi bir kısmı, kelimeler herhangi sırada, Arapça farklı yazımlar\n• Kayıtlar, faturalar, makbuzlar ve siparişler taraf adından bir kelimeyle de bulunur"
+    "ar": "• استيراد شعار كل شركة من أودو إلى الشركة ونماذجها، والشعار العريض (الترويسة كاملة) يصبح «الترويسة العلوية» للنماذج — لا يغيّر ما وضعته بنفسك",
+    "en": "• Each company's logo is imported from Odoo onto the company and its forms; a wide one (a whole letterhead) becomes the forms' top header — never replacing what you set",
+    "tr": "• Her şirketin logosu Odoo'dan şirkete ve formlarına aktarılır; geniş olanı (tam antet) formların üst başlığı olur — sizin koyduğunuzu değiştirmez"
   }
 }
