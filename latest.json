@@ -1,11 +1,11 @@
 {
-  "version": "2026.1.40",
+  "version": "2026.1.42",
   "mandatory": false,
-  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.40/SimplixERP-Setup-2026.1.40.exe",
-  "sha256": "c4fa5f425196db147ea27aff313b73bf373c128e0c99cd2e93e39711e109c5fc",
+  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.42/SimplixERP-Setup-2026.1.42.exe",
+  "sha256": "ff0803fac0ddfd3c0bccedd7a446a3248c3648865f57119e1570a1207c48335f",
   "notes": {
-    "ar": "• خانة «👤 الموظف» في شاشة المستخدم: اختر الموظف فيُكتب الاسم ويبقى مربوطاً (موظف واحد لمستخدم واحد)\n• قائمة لصق / نسخ / قص / تحديد الكل بالزر الأيمن داخل نافذة البرنامج\n• أسطول أودو يُستورد إلى الأصول كمركبات: اللوحة والموديل والهيكل والسائق كمستلم وسجل الصيانة، وتصفية «🚗 المركبات»\n• إصلاح: مورد أو صنف جديد يظهر فوراً في التطبيقات الأخرى\n• القوائم المالية: «👁 عرض الكتاب» بدل زر «عرض» المكرر",
-    "en": "• «👤 Employee» on the user form: pick the employee, the name fills in and stays linked (one employee per user)\n• Right-click Paste / Copy / Cut / Select all inside the program window\n• Odoo fleet imported into fixed assets as vehicles: plate, model, chassis, driver as custodian, service log, and a «🚗 Vehicles» filter\n• Fix: a new supplier or item shows at once in the other apps\n• Financial statements: «👁 View the book» instead of a repeated «View» button",
-    "tr": "• Kullanıcı formunda «👤 Çalışan»: çalışanı seçin, ad yazılır ve bağlı kalır (kullanıcı başına bir çalışan)\n• Program penceresinde sağ tık Yapıştır / Kopyala / Kes / Tümünü seç\n• Odoo filosu duran varlıklara araç olarak aktarılır: plaka, model, şasi, zimmetli sürücü, bakım kaydı ve «🚗 Araçlar» filtresi\n• Düzeltme: yeni tedarikçi veya ürün diğer uygulamalarda hemen görünür\n• Mali tablolar: tekrarlanan «Görüntüle» yerine «👁 Kitabı görüntüle»"
+    "ar": "• الفواتير المستوردة من أودو تُطبع برمز QR الأصلي الموقّع من أودو — تتعرف عليه الهيئة (أعد «استيراد كل شيء» للقديمة)\n• 📎 المرفقات على القيود والفواتير والسندات والأوامر والجهات والأصول، واستيراد مرفقات أودو على نفس السجلات\n• المرفقات لا تُضغط مع كل نسخة احتياطية: النسخة الثانية تأخذ الجديد فقط\n• زر «🔄 تحديث» في رأس كل صفحة\n• جولة المساعدة تظهر مرة واحدة فقط، والنافذة تحفظ اختياراتك بين التشغيلات\n• الأسطول: يجد فئة السيارات تلقائياً، وإن تعذر يذكر السبب في ملاحظات الاستيراد",
+    "en": "• Invoices imported from Odoo print Odoo's original signed QR — recognised by ZATCA (re-run «import everything» for old ones)\n• 📎 Attachments on entries, invoices, vouchers, orders, contacts and assets, and Odoo's attachments imported onto the same records\n• Attachments are not zipped with every backup: the second copy takes only new files\n• «🔄 Refresh» in every page header\n• The help tour shows once; the window keeps your choices between runs\n• Fleet: finds the vehicles category by itself, or says why in the import notes",
+    "tr": "• Odoo'dan aktarılan faturalar Odoo'nun orijinal imzalı QR koduyla yazdırılır — ZATCA tanır (eskiler için «her şeyi aktar»ı yeniden çalıştırın)\n• 📎 Kayıt, fatura, makbuz, sipariş, kişi ve varlıklarda ekler; Odoo ekleri aynı kayıtlara aktarılır\n• Ekler her yedekle sıkıştırılmaz: ikinci kopya yalnızca yenileri alır\n• Her sayfa başlığında «🔄 Yenile»\n• Yardım turu bir kez görünür; pencere seçimlerinizi korur\n• Filo: araç kategorisini kendisi bulur, bulamazsa nedenini notlara yazar"
   }
 }
