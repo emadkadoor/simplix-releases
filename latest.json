@@ -1,11 +1,11 @@
 {
-  "version": "2026.1.42",
+  "version": "2026.1.43",
   "mandatory": false,
-  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.42/SimplixERP-Setup-2026.1.42.exe",
-  "sha256": "ff0803fac0ddfd3c0bccedd7a446a3248c3648865f57119e1570a1207c48335f",
+  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.43/SimplixERP-Setup-2026.1.43.exe",
+  "sha256": "090b1b2bedc89a326a1c6f6e2a1e6af74ff2c1b2ce22e5fe28906706396bc07f",
   "notes": {
-    "ar": "• الفواتير المستوردة من أودو تُطبع برمز QR الأصلي الموقّع من أودو — تتعرف عليه الهيئة (أعد «استيراد كل شيء» للقديمة)\n• 📎 المرفقات على القيود والفواتير والسندات والأوامر والجهات والأصول، واستيراد مرفقات أودو على نفس السجلات\n• المرفقات لا تُضغط مع كل نسخة احتياطية: النسخة الثانية تأخذ الجديد فقط\n• زر «🔄 تحديث» في رأس كل صفحة\n• جولة المساعدة تظهر مرة واحدة فقط، والنافذة تحفظ اختياراتك بين التشغيلات\n• الأسطول: يجد فئة السيارات تلقائياً، وإن تعذر يذكر السبب في ملاحظات الاستيراد",
-    "en": "• Invoices imported from Odoo print Odoo's original signed QR — recognised by ZATCA (re-run «import everything» for old ones)\n• 📎 Attachments on entries, invoices, vouchers, orders, contacts and assets, and Odoo's attachments imported onto the same records\n• Attachments are not zipped with every backup: the second copy takes only new files\n• «🔄 Refresh» in every page header\n• The help tour shows once; the window keeps your choices between runs\n• Fleet: finds the vehicles category by itself, or says why in the import notes",
-    "tr": "• Odoo'dan aktarılan faturalar Odoo'nun orijinal imzalı QR koduyla yazdırılır — ZATCA tanır (eskiler için «her şeyi aktar»ı yeniden çalıştırın)\n• 📎 Kayıt, fatura, makbuz, sipariş, kişi ve varlıklarda ekler; Odoo ekleri aynı kayıtlara aktarılır\n• Ekler her yedekle sıkıştırılmaz: ikinci kopya yalnızca yenileri alır\n• Her sayfa başlığında «🔄 Yenile»\n• Yardım turu bir kez görünür; pencere seçimlerinizi korur\n• Filo: araç kategorisini kendisi bulur, bulamazsa nedenini notlara yazar"
+    "ar": "• زر «📕 PDF» يُخرج الملف فوراً باسمه وحالته كما في أودو (مسودة فاتورة - العميل / فاتورة رقم - العميل) ويحفظه في التنزيلات › Simplix\n• بحث ذكي في كل مكان: أي جزء من الاسم، الكلمات بأي ترتيب، والكتابة بأي شكل (أ/ا، ة/ه، ى/ي، الأرقام العربية)\n• القيود والفواتير والسندات والأوامر تُوجد أيضاً بكلمة من اسم الجهة",
+    "en": "• «📕 PDF» makes the file at once, named by number and state as in Odoo, saved in Downloads › Simplix\n• Smart search everywhere: any part of the name, words in any order, Arabic spelled any common way\n• Entries, invoices, vouchers and orders are also found by a word of their party's name",
+    "tr": "• «📕 PDF» dosyayı hemen, Odoo'daki gibi numara ve duruma göre adlandırıp İndirilenler › Simplix'e kaydeder\n• Her yerde akıllı arama: adın herhangi bir kısmı, kelimeler herhangi sırada, Arapça farklı yazımlar\n• Kayıtlar, faturalar, makbuzlar ve siparişler taraf adından bir kelimeyle de bulunur"
   }
 }
