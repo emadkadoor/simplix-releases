@@ -1,11 +1,11 @@
 {
-  "version": "2026.1.45",
+  "version": "2026.1.46",
   "mandatory": false,
-  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.45/SimplixERP-Setup-2026.1.45.exe",
-  "sha256": "ae435d38edd81434809f1a2ba7a97c5669ce73c139096833b3d6159fa0825ccf",
+  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.46/SimplixERP-Setup-2026.1.46.exe",
+  "sha256": "d6d864617ea26f6d044cc48bb5fbf4c8b3d53e28556377acf14d744586320dd8",
   "notes": {
-    "ar": "• عدد إحصائي بجانب اسم التبويب: العملاء والموردون والجهات حسب الصفة والمنتجات والموظفون\n• عرض ☰ قائمة أو ▦ شبكة لقوائم العملاء والموردين والجهات والمنتجات — يحتفظ كل مستخدم باختياره",
-    "en": "• Counts beside each tab's name: customers, suppliers, contacts by kind, products, employees\n• ☰ List or ▦ grid view for customers, suppliers, contacts and products — each user keeps his own choice",
-    "tr": "• Sekme adlarının yanında sayılar: müşteriler, tedarikçiler, türe göre kişiler, ürünler, çalışanlar\n• Müşteri, tedarikçi, kişi ve ürün listelerinde ☰ liste veya ▦ ızgara görünümü — her kullanıcı kendi seçimini korur"
+    "ar": "• 💬 لوحة الملاحظات والمرفقات بجانب كل سجل مثل أودو: الملف الأول يُعرض فوراً، ضغطتان لملء الشاشة مع ← →، ملاحظات بملفات، وسجل نشاط المستند\n• عرض كل أنواع الملفات داخل البرنامج: PDF، صور، Excel، Word، فيديو، صوت، إيميل، روابط\n• قبول أي ملف بأي نوع وأي حجم — بالسحب إلى أي مكان أو لصق لقطة شاشة Ctrl+V\n• الاستيراد من أودو: كل المرفقات (حتى XML والروابط) + الملاحظات والرسائل بملفاتها\n• زر 📕 PDF يحفظ الملف مباشرة باسمه في كل الشاشات\n• سطر تذييل التقارير يُستورد من أودو",
+    "en": "• 💬 Notes and attachments panel beside every record, like Odoo: first file shown at once, double click for full screen with ← →, notes with files, and the document's activity\n• Every file type shown inside the program: PDF, images, Excel, Word, video, audio, e-mail, links\n• Any file of any type and any size — drag anywhere or paste a screenshot with Ctrl+V\n• Odoo import: all attachments (XML and links too) + notes and messages with their files\n• 📕 PDF button saves the file directly with its name on every screen\n• Report footer line imported from Odoo",
+    "tr": "• 💬 Her kaydın yanında Odoo gibi notlar ve ekler paneli: ilk dosya hemen gösterilir, çift tıkla tam ekran ve ← →, dosyalı notlar ve belge etkinliği\n• Tüm dosya türleri program içinde gösterilir: PDF, resim, Excel, Word, video, ses, e-posta, bağlantılar\n• Her tür ve her boyutta dosya — her yere sürükleyin veya Ctrl+V ile ekran görüntüsü yapıştırın\n• Odoo içe aktarma: tüm ekler (XML ve bağlantılar dahil) + notlar ve mesajlar dosyalarıyla\n• 📕 PDF düğmesi dosyayı her ekranda adıyla doğrudan kaydeder\n• Rapor alt bilgi satırı Odoo'dan aktarılır"
   }
 }
