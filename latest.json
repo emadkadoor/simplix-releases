@@ -1,11 +1,11 @@
 {
-  "version": "2026.1.44",
+  "version": "2026.1.45",
   "mandatory": false,
-  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.44/SimplixERP-Setup-2026.1.44.exe",
-  "sha256": "eb4cfbe0e59c61aa77ac154ad1eb1b42f558a56825f54aad27983b2141bb895a",
+  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.45/SimplixERP-Setup-2026.1.45.exe",
+  "sha256": "ae435d38edd81434809f1a2ba7a97c5669ce73c139096833b3d6159fa0825ccf",
   "notes": {
-    "ar": "• استيراد شعار كل شركة من أودو إلى الشركة ونماذجها، والشعار العريض (الترويسة كاملة) يصبح «الترويسة العلوية» للنماذج — لا يغيّر ما وضعته بنفسك",
-    "en": "• Each company's logo is imported from Odoo onto the company and its forms; a wide one (a whole letterhead) becomes the forms' top header — never replacing what you set",
-    "tr": "• Her şirketin logosu Odoo'dan şirkete ve formlarına aktarılır; geniş olanı (tam antet) formların üst başlığı olur — sizin koyduğunuzu değiştirmez"
+    "ar": "• عدد إحصائي بجانب اسم التبويب: العملاء والموردون والجهات حسب الصفة والمنتجات والموظفون\n• عرض ☰ قائمة أو ▦ شبكة لقوائم العملاء والموردين والجهات والمنتجات — يحتفظ كل مستخدم باختياره",
+    "en": "• Counts beside each tab's name: customers, suppliers, contacts by kind, products, employees\n• ☰ List or ▦ grid view for customers, suppliers, contacts and products — each user keeps his own choice",
+    "tr": "• Sekme adlarının yanında sayılar: müşteriler, tedarikçiler, türe göre kişiler, ürünler, çalışanlar\n• Müşteri, tedarikçi, kişi ve ürün listelerinde ☰ liste veya ▦ ızgara görünümü — her kullanıcı kendi seçimini korur"
   }
 }
