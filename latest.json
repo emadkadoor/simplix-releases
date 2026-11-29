@@ -1,11 +1,11 @@
 {
-  "version": "2026.1.46",
+  "version": "2026.1.47",
   "mandatory": false,
-  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.46/SimplixERP-Setup-2026.1.46.exe",
-  "sha256": "d6d864617ea26f6d044cc48bb5fbf4c8b3d53e28556377acf14d744586320dd8",
+  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.47/SimplixERP-Setup-2026.1.47.exe",
+  "sha256": "db3e0cd3ef8f9e0694dd56f655960c251d83f43d6411957fd9b40e622b2f35fb",
   "notes": {
-    "ar": "• 💬 لوحة الملاحظات والمرفقات بجانب كل سجل مثل أودو: الملف الأول يُعرض فوراً، ضغطتان لملء الشاشة مع ← →، ملاحظات بملفات، وسجل نشاط المستند\n• عرض كل أنواع الملفات داخل البرنامج: PDF، صور، Excel، Word، فيديو، صوت، إيميل، روابط\n• قبول أي ملف بأي نوع وأي حجم — بالسحب إلى أي مكان أو لصق لقطة شاشة Ctrl+V\n• الاستيراد من أودو: كل المرفقات (حتى XML والروابط) + الملاحظات والرسائل بملفاتها\n• زر 📕 PDF يحفظ الملف مباشرة باسمه في كل الشاشات\n• سطر تذييل التقارير يُستورد من أودو",
-    "en": "• 💬 Notes and attachments panel beside every record, like Odoo: first file shown at once, double click for full screen with ← →, notes with files, and the document's activity\n• Every file type shown inside the program: PDF, images, Excel, Word, video, audio, e-mail, links\n• Any file of any type and any size — drag anywhere or paste a screenshot with Ctrl+V\n• Odoo import: all attachments (XML and links too) + notes and messages with their files\n• 📕 PDF button saves the file directly with its name on every screen\n• Report footer line imported from Odoo",
-    "tr": "• 💬 Her kaydın yanında Odoo gibi notlar ve ekler paneli: ilk dosya hemen gösterilir, çift tıkla tam ekran ve ← →, dosyalı notlar ve belge etkinliği\n• Tüm dosya türleri program içinde gösterilir: PDF, resim, Excel, Word, video, ses, e-posta, bağlantılar\n• Her tür ve her boyutta dosya — her yere sürükleyin veya Ctrl+V ile ekran görüntüsü yapıştırın\n• Odoo içe aktarma: tüm ekler (XML ve bağlantılar dahil) + notlar ve mesajlar dosyalarıyla\n• 📕 PDF düğmesi dosyayı her ekranda adıyla doğrudan kaydeder\n• Rapor alt bilgi satırı Odoo'dan aktarılır"
+    "ar": "• تكبير المرفق: زر ⛶ ظاهر دائماً على المعاينة، وكبسة واحدة على ملف PDF تفتحه على كامل الشاشة\n• عدّاد بجانب كل فلتر في قائمة العملاء والموردين (الكل، عليهم رصيد، متأخرون، موقوفون) — نفس عدد أسطر ملف Excel\n• فلتر «موقوفون» صار يعرض الموقوفين فعلاً",
+    "en": "• Enlarge attachment: a ⛶ button always on the preview, and one click on a PDF opens it full screen\n• A count beside every filter in the customers and suppliers list (all, with balance, overdue, stopped) — the same number of rows as the Excel file\n• The «stopped» filter now really lists the stopped ones",
+    "tr": "• Eki büyütme: önizlemede her zaman ⛶ düğmesi, PDF'e tek tıklama tam ekran açar\n• Müşteri ve tedarikçi listesinde her filtrenin yanında sayı (tümü, bakiyeli, gecikmiş, durdurulmuş) — Excel dosyasındaki satır sayısıyla aynı\n• «Durdurulmuş» filtresi artık durdurulanları gerçekten listeler"
   }
 }
