@@ -1,11 +1,11 @@
 {
-  "version": "2026.1.48",
+  "version": "2026.1.49",
   "mandatory": false,
-  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.48/SimplixERP-Setup-2026.1.48.exe",
-  "sha256": "2641db5870bcb5496dcc0693b670a5ccff58c7ca16b6587e2930041f6754674a",
+  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.49/SimplixERP-Setup-2026.1.49.exe",
+  "sha256": "b7ac807421da04d8dde2113818ffded2cfad7fa1496d36d51d446adc769b8a8e",
   "notes": {
-    "ar": "• زر 📕 PDF يحفظ الملف مباشرة بدون أي معاينة — نافذة البرنامج نفسها تطبعه إلى ملف خلال ثانية أو اثنتين\n• البرنامج أخف وأسرع: لم تعد الشاشات تُفحص بالكامل مع كل تغيير صغير\n• سحب مرفقات أودو بأجزاء صغيرة فلا يثقل البرنامج أثناءه\n• أزرار الرأس دائماً في مكانها: أسطر خاصة تحت العنوان تبدأ من طرف الشاشة اليمين",
-    "en": "• 📕 PDF saves the file directly with no preview — the program's own window prints it to a file in a second or two\n• Lighter and faster: screens are no longer fully scanned on every small change\n• Odoo attachments come in small pieces so the program stays quick meanwhile\n• Header buttons always in the same place: their own lines under the title from the screen edge",
-    "tr": "• 📕 PDF dosyayı önizleme olmadan doğrudan kaydeder — programın kendi penceresi bir iki saniyede dosyaya yazdırır\n• Daha hafif ve hızlı: ekranlar artık her küçük değişiklikte baştan taranmıyor\n• Odoo ekleri küçük parçalar halinde gelir, program bu sırada hızlı kalır\n• Üst düğmeler hep aynı yerde: başlığın altında ekran kenarından başlayan kendi satırları"
+    "ar": "• ⚡ التنقل بين الموديولات صار فورياً: الأرصدة والمجاميع الثقيلة تُحسب مرة واحدة وتبقى جاهزة حتى يتغير شيء\n• 📕 زر PDF مثل أودو: الملف يُجهَّز في الخلفية والشاشة لا تتجمد أبداً، ويُحفظ في مجلد التنزيلات مع بطاقة «📂 فتح»\n• زر صغير أخضر ↻ «تحديث البيانات» في كل شاشة يجلب أحدث البيانات دون مغادرتها\n• سطر العميل والمورد يبقى فيه «📄 كشف» فقط\n• تكبير المرفق يعرض ملف PDF بصفحته كاملة بحجمها الطبيعي",
+    "en": "• ⚡ Moving between modules is instant: heavy balances and totals are computed once and kept until something changes\n• 📕 PDF like Odoo: made in the background, the screen never freezes, saved in Downloads with an «📂 Open» card\n• A small green ↻ «Refresh data» button on every screen brings the latest data without leaving it\n• Customer and supplier rows keep only «📄 Statement»\n• Enlarged attachment shows the PDF as a whole page at its natural size",
+    "tr": "• ⚡ Modüller arası geçiş anında: ağır bakiyeler ve toplamlar bir kez hesaplanır ve bir şey değişene kadar hazır tutulur\n• 📕 Odoo gibi PDF: arka planda hazırlanır, ekran asla donmaz, İndirilenler'e kaydedilir ve «📂 Aç» kartı çıkar\n• Her ekranda küçük yeşil ↻ «Verileri yenile» düğmesi, ekrandan çıkmadan en güncel verileri getirir\n• Müşteri ve tedarikçi satırlarında yalnızca «📄 Ekstre» kalır\n• Büyütülen ek, PDF'i doğal boyutunda tam sayfa gösterir"
   }
 }
