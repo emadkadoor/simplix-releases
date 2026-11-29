@@ -1,11 +1,11 @@
 {
-  "version": "2026.1.47",
+  "version": "2026.1.48",
   "mandatory": false,
-  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.47/SimplixERP-Setup-2026.1.47.exe",
-  "sha256": "db3e0cd3ef8f9e0694dd56f655960c251d83f43d6411957fd9b40e622b2f35fb",
+  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.48/SimplixERP-Setup-2026.1.48.exe",
+  "sha256": "2641db5870bcb5496dcc0693b670a5ccff58c7ca16b6587e2930041f6754674a",
   "notes": {
-    "ar": "• تكبير المرفق: زر ⛶ ظاهر دائماً على المعاينة، وكبسة واحدة على ملف PDF تفتحه على كامل الشاشة\n• عدّاد بجانب كل فلتر في قائمة العملاء والموردين (الكل، عليهم رصيد، متأخرون، موقوفون) — نفس عدد أسطر ملف Excel\n• فلتر «موقوفون» صار يعرض الموقوفين فعلاً",
-    "en": "• Enlarge attachment: a ⛶ button always on the preview, and one click on a PDF opens it full screen\n• A count beside every filter in the customers and suppliers list (all, with balance, overdue, stopped) — the same number of rows as the Excel file\n• The «stopped» filter now really lists the stopped ones",
-    "tr": "• Eki büyütme: önizlemede her zaman ⛶ düğmesi, PDF'e tek tıklama tam ekran açar\n• Müşteri ve tedarikçi listesinde her filtrenin yanında sayı (tümü, bakiyeli, gecikmiş, durdurulmuş) — Excel dosyasındaki satır sayısıyla aynı\n• «Durdurulmuş» filtresi artık durdurulanları gerçekten listeler"
+    "ar": "• زر 📕 PDF يحفظ الملف مباشرة بدون أي معاينة — نافذة البرنامج نفسها تطبعه إلى ملف خلال ثانية أو اثنتين\n• البرنامج أخف وأسرع: لم تعد الشاشات تُفحص بالكامل مع كل تغيير صغير\n• سحب مرفقات أودو بأجزاء صغيرة فلا يثقل البرنامج أثناءه\n• أزرار الرأس دائماً في مكانها: أسطر خاصة تحت العنوان تبدأ من طرف الشاشة اليمين",
+    "en": "• 📕 PDF saves the file directly with no preview — the program's own window prints it to a file in a second or two\n• Lighter and faster: screens are no longer fully scanned on every small change\n• Odoo attachments come in small pieces so the program stays quick meanwhile\n• Header buttons always in the same place: their own lines under the title from the screen edge",
+    "tr": "• 📕 PDF dosyayı önizleme olmadan doğrudan kaydeder — programın kendi penceresi bir iki saniyede dosyaya yazdırır\n• Daha hafif ve hızlı: ekranlar artık her küçük değişiklikte baştan taranmıyor\n• Odoo ekleri küçük parçalar halinde gelir, program bu sırada hızlı kalır\n• Üst düğmeler hep aynı yerde: başlığın altında ekran kenarından başlayan kendi satırları"
   }
 }
