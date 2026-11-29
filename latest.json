@@ -1,11 +1,11 @@
 {
-  "version": "2026.1.49",
+  "version": "2026.1.50",
   "mandatory": false,
-  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.49/SimplixERP-Setup-2026.1.49.exe",
-  "sha256": "b7ac807421da04d8dde2113818ffded2cfad7fa1496d36d51d446adc769b8a8e",
+  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.50/SimplixERP-Setup-2026.1.50.exe",
+  "sha256": "a31d817b5ccebf98e129d7772a36ef614a2ec917df18ec734a1f6d1b03ee94b9",
   "notes": {
-    "ar": "• ⚡ التنقل بين الموديولات صار فورياً: الأرصدة والمجاميع الثقيلة تُحسب مرة واحدة وتبقى جاهزة حتى يتغير شيء\n• 📕 زر PDF مثل أودو: الملف يُجهَّز في الخلفية والشاشة لا تتجمد أبداً، ويُحفظ في مجلد التنزيلات مع بطاقة «📂 فتح»\n• زر صغير أخضر ↻ «تحديث البيانات» في كل شاشة يجلب أحدث البيانات دون مغادرتها\n• سطر العميل والمورد يبقى فيه «📄 كشف» فقط\n• تكبير المرفق يعرض ملف PDF بصفحته كاملة بحجمها الطبيعي",
-    "en": "• ⚡ Moving between modules is instant: heavy balances and totals are computed once and kept until something changes\n• 📕 PDF like Odoo: made in the background, the screen never freezes, saved in Downloads with an «📂 Open» card\n• A small green ↻ «Refresh data» button on every screen brings the latest data without leaving it\n• Customer and supplier rows keep only «📄 Statement»\n• Enlarged attachment shows the PDF as a whole page at its natural size",
-    "tr": "• ⚡ Modüller arası geçiş anında: ağır bakiyeler ve toplamlar bir kez hesaplanır ve bir şey değişene kadar hazır tutulur\n• 📕 Odoo gibi PDF: arka planda hazırlanır, ekran asla donmaz, İndirilenler'e kaydedilir ve «📂 Aç» kartı çıkar\n• Her ekranda küçük yeşil ↻ «Verileri yenile» düğmesi, ekrandan çıkmadan en güncel verileri getirir\n• Müşteri ve tedarikçi satırlarında yalnızca «📄 Ekstre» kalır\n• Büyütülen ek, PDF'i doğal boyutunda tam sayfa gösterir"
+    "ar": "• 📕 زر PDF لم يعد يعلّق البرنامج أبداً: الملف يُجهَّز في الخلفية ويُحفظ في التنزيلات مع بطاقة «📂 فتح»\n• ⚡ قائمة طلبات وأوامر الشراء تفتح فوراً (كانت آلاف الاستعلامات في كل فتحة)\n• زر «تسجيل الخروج» جنب «الإعدادات» بدل زاوية النافذة تحت زر الإغلاق\n• ألوان أهدأ وأرتب لخانة الموافقة: شارة واحدة، وزرقاء «✋ دورك» عندما يكون الدور لك",
+    "en": "• 📕 The PDF button never freezes the program: the file is made in the background and saved in Downloads with an «📂 Open» card\n• ⚡ The purchase requests and orders list opens instantly (it ran thousands of queries on each opening)\n• «Sign out» sits beside «Settings» instead of the window corner under the close button\n• Calmer, tidier approval colours: one chip, solid blue «✋ Your turn» when it is yours",
+    "tr": "• 📕 PDF düğmesi programı artık asla dondurmaz: dosya arka planda hazırlanır ve «📂 Aç» kartıyla İndirilenler'e kaydedilir\n• ⚡ Satın alma talepleri ve siparişleri listesi anında açılır (her açılışta binlerce sorgu çalışıyordu)\n• «Çıkış» düğmesi kapatma düğmesinin altındaki pencere köşesi yerine «Ayarlar»ın yanında\n• Daha sakin, düzenli onay renkleri: tek rozet, sıra sizdeyken mavi «✋ Sıra sizde»"
   }
 }
