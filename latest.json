@@ -1,11 +1,11 @@
 {
-  "version": "2026.1.58",
+  "version": "2026.1.59",
   "mandatory": false,
-  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.58/SimplixERP-Setup-2026.1.58.exe",
-  "sha256": "d9aa3c39bcd0fb7ee1f9a9b63d7d3716c4f95938dac3f82a3e39ee64c88ee574",
+  "url": "https://github.com/emadkadoor/simplix-releases/releases/download/v2026.1.59/SimplixERP-Setup-2026.1.59.exe",
+  "sha256": "bfeee812c98cd92171fadf59ae03f3f5e6a5214b2edb7089323a9e242663b70b",
   "notes": {
-    "ar": "• 🪟 الثيم الشفاف: الرأس وشريط الأقسام صارا لوحين زجاجيين عائمين فوق خلفية بألوان سمبلكس، والبطاقات زجاجية — وزر «🪟 الثيم» بجانب «مساعدة» يرجعك للشكل الكلاسيكي متى شئت\n• 🔌 الربط مع أودو: إذا تعذّر الاتصال يشرح البرنامج السبب بالعربي (الرابط، الإنترنت، جدار الحماية، البروكسي…) مع ما فحصه، ورسالة الخطأ كاملة بلا قطع",
-    "en": "• 🪟 Transparent theme: the header and the tabs float as two glass panels over a background in Simplix colours, and the cards are frosted glass — the «🪟 Theme» button beside «Help» brings back the classic look whenever you like\n• 🔌 Odoo link: when it cannot connect, the program explains why in words (the link, the internet, a firewall, a proxy…), shows what it checked, and the whole error text without cutting it",
-    "tr": "• 🪟 Şeffaf tema: başlık ve sekmeler, Simplix renklerindeki bir arka planın üzerinde yüzen iki cam panel oldu, kartlar buzlu cam — «Yardım» yanındaki «🪟 Tema» düğmesi istediğiniz zaman klasik görünüme döndürür\n• 🔌 Odoo bağlantısı: bağlanamadığında program nedenini açıkça anlatır (bağlantı, internet, güvenlik duvarı, proxy…), neyi kontrol ettiğini ve hata metninin tamamını kesmeden gösterir"
+    "ar": "• 🎨 مظهر كحلي شفاف بتصميم عصري: الرأس وشريط الأقسام لوحان زجاجيان كحليان عائمان، والقسم المفتوح بحبّة بيضاء، وأزرار الرأس أنظف وأرتب\n• 🎨 زر «المظهر» بجانب «مساعدة» مثل إعدادات الآيفون: كحلي شفاف (الافتراضي) · كحلي بدون شفافية · فاتح شفاف · كلاسيكي — يُحفظ اختيارك على الجهاز",
+    "en": "• 🎨 A modern transparent navy look: the header and the tabs float as two navy glass panels, the open tab is a white pill, and the header's buttons are cleaner and tidier\n• 🎨 An «Appearance» button beside «Help», like an iPhone's settings: transparent navy (default) · navy without transparency · transparent light · classic — your choice is kept on this computer",
+    "tr": "• 🎨 Modern, şeffaf lacivert görünüm: başlık ve sekmeler iki lacivert cam panel olarak yüzer, açık sekme beyaz bir hap, başlık düğmeleri daha sade ve düzenli\n• 🎨 «Yardım» yanında iPhone ayarları gibi «Görünüm» düğmesi: şeffaf lacivert (varsayılan) · şeffaflık olmadan lacivert · şeffaf açık · klasik — seçiminiz bu bilgisayarda saklanır"
   }
 }
